@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(120deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* =====================
+   JUDUL
+===================== */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #1e3c72;
+}
+
+h3 {
+    margin: 25px 0 10px;
+    color: #2a5298;
+}
+
+/* =====================
+   FORM
+===================== */
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+form input,
+form select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    flex: 1;
+}
+
+form input:focus,
+form select:focus {
+    outline: none;
+    border-color: #2a5298;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #2a5298;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e3c72;
+}
+
+button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+/* =====================
+   TABLE
+===================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th {
+    background: #2a5298;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+table tr:hover {
+    background: #f1f5ff;
+}
+
+/* =====================
+   AKSI LINK
+===================== */
+a {
+    color: #2a5298;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =====================
+   ALERT
+===================== */
+.alert {
+    margin-top: 15px;
+    padding: 10px;
+    background: #fff3cd;
+    border-left: 5px solid #ffc107;
+}
+
+/* =====================
+   GANTT CHART
+===================== */
+.gantt {
+    margin-top: 15px;
+    padding: 10px;
+    background: #f4f6f9;
+    border-radius: 8px;
+}
+
+.gantt span {
+    display: inline-block;
+    padding: 10px 14px;
+    margin: 5px 4px;
+    background: linear-gradient(120deg, #6dd5ed, #2193b0);
+    color: white;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* =====================
+   FOOT BUTTONS
+===================== */
+.footer-btn {
+    margin-top: 20px;
+}
+
+.footer-btn a {
+    display: inline-block;
+    padding: 10px 15px;
+    background: #2a5298;
+    color: white;
+    border-radius: 6px;
+    margin-right: 8px;
+}
+
+.footer-btn a.red {
+    background: #dc3545;
+}
+
+.footer-btn a:hover {
+    opacity: 0.9;
+}
